@@ -4,7 +4,8 @@
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <title>Unity Web Player | mini Rally</title>
-    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <link rel="icon" type="image/png" href="TemplateData/favicon.png">
+    <link rel="apple-touch-icon" href="TemplateData/apple-touch-icon.png">
     <link rel="stylesheet" href="TemplateData/style.css">
   </head>
   <body>
@@ -57,12 +58,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/9d664ac7ee27d7e530cddf7f400d44ae.loader.js";
+      var loaderUrl = buildUrl + "/c63d6e55477e53aa40d66c5f870a77f2.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/363901107be775861466746f21ca467c.data.unityweb",
+        dataUrl: buildUrl + "/fcc285bfc6cd201e2c0e073e4c10684e.data.unityweb",
         frameworkUrl: buildUrl + "/d3fbc313cba3a6ae68b7a71e22f5335d.framework.js.unityweb",
-        codeUrl: buildUrl + "/a9f195ca4f278575824aa8dd21dac9d0.wasm.unityweb",
+        codeUrl: buildUrl + "/a0e9bc20c67838278f5fa739412a55cb.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
 
         // If you have a custom web site structure, or want to place multiple Unity build instances on the same page,
@@ -98,7 +99,7 @@
       // JS_FileSystem_Sync() behavior, but in future Unity version, this will be
       // expected to change.
 
-      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
         // Mobile device style: fill the whole browser client area with the game canvas:
 
         var meta = document.createElement('meta');
